@@ -33,7 +33,8 @@
 | 데굴데굴 퍼즐 | [lde0707/Puzzle](https://github.com/lde0707/Puzzle) |
 | Rushitadel | [lde0707/Roguelike-Defense](https://github.com/lde0707/Roguelike-Defense) |
 | 쓰레기 집게 소년 | [lde0707/Capstone](https://github.com/lde0707/Capstone) |
-| 접힌 빛 | [lde0707/Book-tower](https://github.com/lde0707/Book-tower) |
+| 반짝동네 | [lde0707/JodalPang](https://github.com/lde0707/JodalPang) |
+| 접힌 빛 (이전 작품) | [lde0707/Book-tower](https://github.com/lde0707/Book-tower) |
 | FlyEditor | [lde0707/FlyEditor](https://github.com/lde0707/FlyEditor) |
 | StillDrawn | [lde0707/Unfinished-Sketchbook](https://github.com/lde0707/Unfinished-Sketchbook) |
 
@@ -74,7 +75,7 @@
 
 ## 자료 안내
 
-게임 이미지, 분석서 이미지, QA 엑셀은 이 저장소에 보관해 함께 배포합니다. 게임 6개의 개발 소스를 위 GitHub 저장소에서 공개합니다. 진주도둑들 팀 저장소는 비공개입니다.
+게임 이미지, 분석서 이미지, QA 엑셀은 이 저장소에 보관해 함께 배포합니다. 이전 작품을 포함해 게임 7개의 개발 소스를 위 GitHub 저장소에서 공개합니다. 진주도둑들 팀 저장소는 비공개입니다.
 
 검증 범위는 각 보고서에 적었습니다. 전체 스테이지 완주나 모든 PC 환경에서의 동작을 의미하지 않습니다. 진주도둑들 수정 빌드는 팀 비공개 Release에 있으며 STOVE 판매 빌드는 별도입니다.
 
