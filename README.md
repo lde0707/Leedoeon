@@ -22,7 +22,9 @@
 | **Rushitadel** | 3인 팀 · 포탑 성장·전투·재화 시스템 기획 | 전투·라운드 전환·이동과 반동의 화면 경계 |
 | **FlyEditor** | 1인 개발 중 · 접기·비행·연구 구현과 테스트 | 접기·되돌리기·연구 구매·형상과 재화 저장 |
 
-쓰레기 집게 소년, StillDrawn, 접힌 빛, GreenWay와 AI Shorts 자동화도 [포트폴리오의 참여 프로젝트](https://leedoeon.vercel.app/qa/index.html#projects)에서 볼 수 있습니다.
+쓰레기 집게 소년, StillDrawn, 반짝동네, GreenWay와 AI Shorts 자동화도 [포트폴리오의 참여 프로젝트](https://leedoeon.vercel.app/qa/index.html#projects)에서 볼 수 있습니다.
+
+반짝동네는 미션 보상으로 장비를 선택해 공원·학교·습지를 복구하는 청소·조달 체험 게임입니다. [최신 소개 영상](https://leedoeon.vercel.app/assets/jodalpang/20261123/introduction.mp4)과 실제 UI 화면을 포트폴리오에서 볼 수 있습니다. 구매·보상·지도 동기화는 검증 설계 단계로 표시하고, 기존 실행 보고서와 구분합니다.
 
 ## 공개 게임 소스
 
@@ -48,7 +50,7 @@
 | Rushitadel | 전투 진행·이동 및 반동 경계 | [QA 보고서](https://leedoeon.vercel.app/qa/reports/rushitadel.xlsx) |
 | 쓰레기 집게 소년 | 시작 안정성·수집·분리수거 판정 | [QA 보고서](https://leedoeon.vercel.app/qa/reports/trash-boy.xlsx) |
 | StillDrawn | 프롤로그 진입·지도·체크포인트 복원 | [QA 보고서](https://leedoeon.vercel.app/qa/reports/stilldrawn.xlsx) |
-| 접힌 빛 | 퍼즐 로직·첫 방 조작·다리·일시정지 | [QA 보고서](https://leedoeon.vercel.app/qa/reports/booktower.xlsx) |
+| 접힌 빛 (이전 작품 기록) | 퍼즐 로직·첫 방 조작·다리·일시정지 | [QA 보고서](https://leedoeon.vercel.app/qa/reports/booktower.xlsx) |
 | GreenWay | Figma 프로토타입의 동의·경로·설정 | [QA 보고서](https://leedoeon.vercel.app/qa/reports/greenway.xlsx) |
 | FlyEditor | 접기·비행 정산·연구 구매·재실행 | [QA 보고서](https://leedoeon.vercel.app/qa/reports/flyeditor.xlsx) |
 

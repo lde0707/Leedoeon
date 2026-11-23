@@ -1,0 +1,55 @@
+{
+  "updated": "2026-11-23",
+  "title": "반짝동네 — 나르미와 달이의 깨끗한 하루",
+  "source_video": "AI게임_시연영상_반짝동네_이도언.mp4",
+  "source_sha256": "846f12032a61781d69fd3126e109646039e13ce605ae7aed93b5bc8b834a30fa",
+  "duration_seconds": 58.133,
+  "source_size": [
+    1920,
+    1080
+  ],
+  "web_video_size": [
+    1280,
+    720
+  ],
+  "screenshots": [
+    {
+      "file": "01-title.webp",
+      "source_seconds": 9.4
+    },
+    {
+      "file": "02-mission.webp",
+      "source_seconds": 12
+    },
+    {
+      "file": "03-pump.webp",
+      "source_seconds": 16
+    },
+    {
+      "file": "04-shop.webp",
+      "source_seconds": 21.8
+    },
+    {
+      "file": "05-cleaning.webp",
+      "source_seconds": 32
+    },
+    {
+      "file": "06-campus.webp",
+      "source_seconds": 48
+    },
+    {
+      "file": "07-map.webp",
+      "source_seconds": 54
+    }
+  ],
+  "references": [
+    "README.md",
+    "Docs/CasualUI/README.md",
+    "Docs/FirstPlayAudit/README.md",
+    "Assets/Scripts/FieldProgress.cs",
+    "Assets/Scripts/Framework/Adapters/StageOneAdapter.cs",
+    "Assets/Scripts/Framework/Adapters/StageThreeAdapter.cs",
+    "참가신청서_AI게임_이도언.pdf (game description and individual-entry classification only)"
+  ],
+  "verification_scope": "Extracted original video frames and reviewed current project sources. Portfolio QA checks are design conditions, not new gameplay execution results."
+}
