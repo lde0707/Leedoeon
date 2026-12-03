@@ -1,0 +1,86 @@
+{
+  "captured": "2026-12-03",
+  "unity": "6000.3.10f1",
+  "source": "Puzzle/Sites/mallang-orbit/public (matches local Unity WebGL data/WASM)",
+  "data_sha256": "9b1e8438ca921787e0e41b30fa2b98e68fad232495fbe050872c87de6d610174",
+  "wasm_sha256": "b27c5974300840fcf52f10d67e888a6c39e3c60c8d52851c20c3652b484d39ed",
+  "method": "Original Unity canvas captures after normal keyboard/mouse input. Stages 1–4 completed to unlock the two-character stage 5. Supplementary first theme stages and wardrobe captured through UI.",
+  "author_intent": "조작과 클리어 조건은 간단하지만, 고뇌를 하는 그런 재미",
+  "intent_source": "Confirmed by project author on 2026-12-03",
+  "screenshots": [
+    {
+      "file": "01-home.webp",
+      "width": 960,
+      "height": 1800,
+      "capture": "01-home.png"
+    },
+    {
+      "file": "02-levels.webp",
+      "width": 960,
+      "height": 1800,
+      "capture": "02-levels.png"
+    },
+    {
+      "file": "03-first-steps.webp",
+      "width": 960,
+      "height": 1800,
+      "capture": "04-basic-start.png"
+    },
+    {
+      "file": "04-shared-before.webp",
+      "width": 960,
+      "height": 1800,
+      "capture": "06-two-friends.png"
+    },
+    {
+      "file": "05-shared-after.webp",
+      "width": 960,
+      "height": 1800,
+      "capture": "07-shared-move.png"
+    },
+    {
+      "file": "06-undo.webp",
+      "width": 960,
+      "height": 1800,
+      "capture": "08-undo.png"
+    },
+    {
+      "file": "07-portal.webp",
+      "width": 960,
+      "height": 1800,
+      "capture": "mechanics/portal-after.png"
+    },
+    {
+      "file": "08-resize.webp",
+      "width": 960,
+      "height": 1800,
+      "capture": "mechanics/resize-after.png"
+    },
+    {
+      "file": "09-turn-path.webp",
+      "width": 960,
+      "height": 1800,
+      "capture": "mechanics/blink-after.png"
+    },
+    {
+      "file": "10-clear.webp",
+      "width": 960,
+      "height": 1800,
+      "capture": "05-clear.png"
+    },
+    {
+      "file": "11-collection.webp",
+      "width": 960,
+      "height": 1800,
+      "capture": "supplement/collection.png"
+    },
+    {
+      "file": "12-draw-reward.webp",
+      "width": 960,
+      "height": 1800,
+      "capture": "supplement/draw-reward.png"
+    }
+  ],
+  "video": "play-flow.mp4",
+  "qa_scope": "Screenshots demonstrate selected play flows. Existing Excel execution dates/results are preserved separately; no claim of full 128-stage manual completion."
+}
