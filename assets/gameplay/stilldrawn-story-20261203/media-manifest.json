@@ -1,0 +1,96 @@
+{
+  "captured": "2026-12-03",
+  "project": "StillDrawn",
+  "team_size": 1,
+  "status": "In development",
+  "unity": "6000.5.3f1",
+  "source_build": "Unfinished-Sketchbook/Builds/WebGLSite/dist",
+  "game_data_sha256": "4b20a8354ea7993e995fd2113298525f70a900c1cc945805114b06077258593c",
+  "method": "Fresh browser profile, local latest WebGL build, real keyboard and mouse inputs in headless Chrome. Documented read-only reports observed game state. No teleports, ability grants, forced defeats or game source changes. PNG captures converted to WebP without compositing or brightness changes.",
+  "capture_scope": "Title, prologue-to-main traversal, west exploration, guardian defeated with attack inputs, E pickup of wall jump, return to chimney and actual wall-jump use, map and controls. Upper-route completion and later abilities were not established by this capture. Existing QA workbook dates and results are unchanged.",
+  "observations": {
+    "prologue_to_main": true,
+    "guardian_initial_health": 9,
+    "guardian_final_health": 0,
+    "walljump_before_pickup": false,
+    "walljump_after_pickup": true,
+    "pickup_collected": true,
+    "actual_walljump_registered": true,
+    "page_errors": [],
+    "runtime_exceptions": []
+  },
+  "author_intent": "플레이어가 직접 돌아다니며 길을 찾고, 다음 스토리가 이어지며, 점점 능력이 많아지며 강해진 듯한 느낌을 받는거",
+  "intent_confirmed": "2026-12-03",
+  "screenshots": [
+    {
+      "file": "01-title.webp",
+      "width": 1920,
+      "height": 1080,
+      "capture": "01-title.png",
+      "sha256": "abbe1965658e5099efd7622e4a8b4b11fc1d50801405db2d549f9291114d4279"
+    },
+    {
+      "file": "02-prologue.webp",
+      "width": 1920,
+      "height": 1080,
+      "capture": "03-prologue-start.png",
+      "sha256": "266db7cd307dd0005226b7e6b39da0c858d6e804234b7b8100bba0f1d1691eee"
+    },
+    {
+      "file": "03-explore.webp",
+      "width": 1920,
+      "height": 1080,
+      "capture": "08-region-arrival.png",
+      "sha256": "f6341e37c983bb593040f9e4839344fede188fd9d7c80baa540c8c9f479fe5e6"
+    },
+    {
+      "file": "04-guardian.webp",
+      "width": 1920,
+      "height": 1080,
+      "capture": "12-guardian-encounter.png",
+      "sha256": "9aa50cbc8dfbae2802435fb729b38a58d5ce4975f8f7b1b29ab92f3e4da0e9fe"
+    },
+    {
+      "file": "05-before-ability.webp",
+      "width": 1920,
+      "height": 1080,
+      "capture": "11-chimney-before.png",
+      "sha256": "779d3f6f7c4faab7b5c496e4ef988123e0c132fd8862928f6807819ff1a63289"
+    },
+    {
+      "file": "06-hand.webp",
+      "width": 1920,
+      "height": 1080,
+      "capture": "15-hand-pickup.png",
+      "sha256": "d9f12f8915c7b22dee615a5a0063c7eb6bd7186b6653ce7ae86e1874b4d53354"
+    },
+    {
+      "file": "07-ability.webp",
+      "width": 1920,
+      "height": 1080,
+      "capture": "16-ability-acquired.png",
+      "sha256": "50800de94312872e8b9aae4773d3ea30fa90d3af50bb6e702bc28fbeaafde836"
+    },
+    {
+      "file": "08-walljump.webp",
+      "width": 1920,
+      "height": 1080,
+      "capture": "19-walljump.png",
+      "sha256": "40936c567ef55e633087cca1cb81cf37160d109ef136bd58147fe252dddcf5c4"
+    },
+    {
+      "file": "09-map.webp",
+      "width": 1920,
+      "height": 1080,
+      "capture": "22-explored-map.png",
+      "sha256": "15e1eaf6c88e5ce2a97993d749f3b638e4ee2b5462974c7d401d492f757a0f43"
+    },
+    {
+      "file": "10-controls.webp",
+      "width": 1920,
+      "height": 1080,
+      "capture": "23-controls.png",
+      "sha256": "57ce67ec5185760d3836bbb27dbfc6fd88586fceb8563b55cc979107ff6190cc"
+    }
+  ]
+}
