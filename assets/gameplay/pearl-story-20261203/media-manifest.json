@@ -1,0 +1,88 @@
+{
+  "captured": "2026-12-03",
+  "project": "진주도둑들",
+  "team_size": 4,
+  "portfolio_owner_role": "시스템 기획·출시 대응·결함 보고·재검증",
+  "unity": "6000.3.10f1",
+  "source_build": "GameEngine_Pearl-Thieves/Builds/PlayerQA-20261114",
+  "assembly_sha256": "64b522c88fa5b2e00a24f356125a850abf2f88e31fa393ad5967d1706e11c0f1",
+  "method": "Native Windows game screen capture after real UI/keyboard/mouse inputs through the existing QA input bridge. Dedicated QA company save domain, reused legitimate QA progression. No currency grants, state setters, scene teleports, forced victories or source changes.",
+  "capture_scope": "Menus, deck, Stage 1 summons/combat/boss/victory and shop purchases. STOVE authentication, online ranking and full campaign completion are outside this capture.",
+  "author_intent": "고전 게임인 전쟁시대와 비슷한 조작감의 게임을 만들며 어린 아이들도 할 수 있는 캐주얼한 게임을 만드려고 했다.",
+  "intent_confirmed": "2026-12-03",
+  "screenshots": [
+    {
+      "file": "01-title.webp",
+      "width": 1920,
+      "height": 1080,
+      "capture": "01-title-1920.png"
+    },
+    {
+      "file": "02-modes.webp",
+      "width": 1920,
+      "height": 1080,
+      "capture": "02-modes-1920.png"
+    },
+    {
+      "file": "03-stage-map.webp",
+      "width": 1920,
+      "height": 1080,
+      "capture": "03-stage-map-1920.png"
+    },
+    {
+      "file": "04-deck.webp",
+      "width": 1920,
+      "height": 1080,
+      "capture": "04-deck-1920.png"
+    },
+    {
+      "file": "05-controls.webp",
+      "width": 1920,
+      "height": 1080,
+      "capture": "11-battle-help.png"
+    },
+    {
+      "file": "06-summon.webp",
+      "width": 1920,
+      "height": 1080,
+      "capture": "battle-live-03.png"
+    },
+    {
+      "file": "07-army.webp",
+      "width": 1920,
+      "height": 1080,
+      "capture": "battle-live-15.png"
+    },
+    {
+      "file": "08-boss.webp",
+      "width": 1920,
+      "height": 1080,
+      "capture": "battle-live-25.png"
+    },
+    {
+      "file": "09-victory.webp",
+      "width": 1920,
+      "height": 1080,
+      "capture": "battle-result.png"
+    },
+    {
+      "file": "10-growth-before.webp",
+      "width": 1920,
+      "height": 1080,
+      "capture": "17-growth-before.png"
+    },
+    {
+      "file": "11-growth-after.webp",
+      "width": 1920,
+      "height": 1080,
+      "capture": "18-growth-after.png"
+    },
+    {
+      "file": "12-pearl-shop.webp",
+      "width": 1920,
+      "height": 1080,
+      "capture": "19-pearl-shop-after-clear.png"
+    }
+  ],
+  "qa_records": "Existing workbook, test dates, prior observations and official STOVE release are preserved separately."
+}
