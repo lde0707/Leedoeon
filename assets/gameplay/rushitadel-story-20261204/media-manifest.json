@@ -1,0 +1,117 @@
+{
+  "project": "Rushitadel",
+  "captured_dates": [
+    "2026-12-03",
+    "2026-12-04"
+  ],
+  "team_size": 3,
+  "portfolio_owner_role": "포탑 성장·증강·전투 시스템 기획",
+  "unity": "6000.5.3f1",
+  "game_source_commit": "3de2cb52edcf2f95196bbae9575359a8659924d8",
+  "assembly_sha256": "aae80904a6ca35a6f3459e06ae3863fc45ecbf1593f03857a331f922d68bc9c2",
+  "build_method": "Existing PortfolioQaBuild.Build on current source. Input-only PORTFOLIO_QA build, separate QA company/save domain, Direct3D 11 rendering in an offscreen Windows player. Original Unity auto-serialized settings restored to exact HEAD content and repository verified clean.",
+  "capture_method": "Real mouse/keyboard inputs through existing input-only QA probe, read-only state observation and ScreenCapture. No invulnerability, grants, teleports, forced waves or victories. WebP conversion without compositing, crop or brightness edits. Video uses actual frame timing from continuous screen captures.",
+  "author_intent": "레트로 탄막 장르에 도탄을 더해, 튕기는 탄을 피하고 부수며 목적지로 전진하는 게임을 만들고자 했다.",
+  "observed_scope": {
+    "stage": 1,
+    "furthest_round": 2,
+    "experience": 140,
+    "transformations_selected": 1,
+    "owned_web_nodes": 2,
+    "counter_projectile_observed": true,
+    "power_shot_cost_observed": true,
+    "save_warning": "저장 데이터의 필수 값이 올바르지 않습니다.",
+    "save_warning_status": "Observed, unresolved; cause and save/restore retest not established by this introduction capture.",
+    "full_run_clear": false,
+    "all_bosses_cleared": false
+  },
+  "legacy_material": "Existing four boss showcase videos and historical QA workbook/results retained; these are separate recordings/builds. Historical test dates unchanged.",
+  "screenshots": [
+    {
+      "file": "01-title.webp",
+      "capture": "01-title.png",
+      "width": 1920,
+      "height": 1080,
+      "sha256": "404fdf1c45d8a3da37f6dcce930eee4b35f029062f259b8b8657e7e7f548d0e5"
+    },
+    {
+      "file": "02-themes.webp",
+      "capture": "04-theme-selected.png",
+      "width": 1920,
+      "height": 1080,
+      "sha256": "5f2289806526ad9fdc9e3ae37e75c3d24de01a2806d8692d88f2799b38e13ac8"
+    },
+    {
+      "file": "03-combat.webp",
+      "capture": "08-combat-02.png",
+      "width": 1920,
+      "height": 1080,
+      "sha256": "8b5e3cc9a4ffe79c3d984c3457639b763d56ee86e51649972d8302fb2017b744"
+    },
+    {
+      "file": "04-pressure.webp",
+      "capture": "08-combat-08.png",
+      "width": 1920,
+      "height": 1080,
+      "sha256": "42f70551a099028c810682f4478122f3c898c9a857939d73fb79eaf62fe3b611"
+    },
+    {
+      "file": "05-counter.webp",
+      "capture": "17-counter-ricochet.png",
+      "width": 1920,
+      "height": 1080,
+      "sha256": "44b9b92617cfecd3d9625cbb20e64c01b56948110ac141fbca9d2ce26c085556"
+    },
+    {
+      "file": "06-power.webp",
+      "capture": "15-power-shot.png",
+      "width": 1920,
+      "height": 1080,
+      "sha256": "844b4000475fccf678c21f5f69fc50efb57cf489c0d593d93913db9daa748e2e"
+    },
+    {
+      "file": "07-transformation.webp",
+      "capture": "11-transform-choice.png",
+      "width": 1920,
+      "height": 1080,
+      "sha256": "f72aaf920038290bb0c55422956364eb60e9d5a7c24df6f499e55350cc24c6bb"
+    },
+    {
+      "file": "08-applied.webp",
+      "capture": "12-transformed-battle.png",
+      "width": 1920,
+      "height": 1080,
+      "sha256": "6289e000adcd3dc983ce6b13ebd69060c816492d1bcc68d4ae78f4716d7564d5"
+    },
+    {
+      "file": "09-web.webp",
+      "capture": "06-web-tree.png",
+      "width": 1920,
+      "height": 1080,
+      "sha256": "e63a3f0370e46e0542aa18cb134ef39e225459b03069ba6e3aadf8e98657c8ff"
+    },
+    {
+      "file": "10-slots.webp",
+      "capture": "02-slots.png",
+      "width": 1920,
+      "height": 1080,
+      "sha256": "9024303d685046ac5f7735a433d585683f36e3ea2207b822f8409c1d84b52685"
+    },
+    {
+      "file": "11-save-warning.webp",
+      "capture": "19-pause-save-warning.png",
+      "width": 1920,
+      "height": 1080,
+      "sha256": "ae570b19c25474b07f219fb737ee3cc3cd9edebfa6d715c3a84c3f0d93e9dd3d"
+    }
+  ],
+  "video": {
+    "file": "combat-ricochet.mp4",
+    "width": 1280,
+    "height": 720,
+    "frames_captured": 86,
+    "capture_span_seconds": 11.658941800007597,
+    "counter_observations": 1,
+    "sha256": "f5c2fcbd1dfd68c0c333f921b2b876bfbbe398946a35a77998114cf8946844c9"
+  }
+}
