@@ -1,0 +1,126 @@
+{
+  "project": "쓰레기 집게 소년",
+  "capture_date": "2026-12-04",
+  "team_size": 4,
+  "portfolio_owner_role": "콘셉트·경제 구조 기획·시스템 구현",
+  "unity": "6000.3.10f1",
+  "game_source_commit": "e9025bf954bc48f902d7dd740cfa0f25304f80ad",
+  "preserved_existing_source_diff_sha256": "727e2b049398a7ee79d06451e2b5fa4eec4e74d4918fcaa96f5ec2161a217a5a",
+  "assembly_sha256": "442d9649cf61be419a7a102c171a314e9a5bbf6ac78b20844ed1403f8f24cbd7",
+  "build_method": "Current local source through existing PortfolioQaBuild.Build. PORTFOLIO_QA input/read-only probe, separate QA company/save domain, Direct3D 11, offscreen Windows player. Existing dirty Unity settings preserved byte-for-byte; no gameplay-source edits.",
+  "capture_method": "Ordinary movement, digging, interaction, category-key and menu inputs. Read-only state observations and Unity ScreenCapture. No state setters, invulnerability, grants, forced completion, or gameplay teleports. WebP conversion only; no crop, brightness edits, compositing or generated game imagery.",
+  "presentation_scope": "Implemented mechanics and observed first-day play. Personal author intent is awaiting confirmation and is not invented.",
+  "observed_scope": {
+    "first_day_seconds": 120,
+    "initial_money": 200,
+    "initial_base_quota": 700,
+    "collected_item": "은박 접시",
+    "initial_item_value": 59,
+    "deposit_kept_money": 200,
+    "correct_category": "Digit5 / Aluminum",
+    "correct_reward": 91,
+    "after_correct_money": 291,
+    "mine_stock_recovered": 2,
+    "mine_stock_value": 622,
+    "delivered_today_after_recycling": 1055,
+    "quota_stages_cleared": 1,
+    "current_next_stage_target": 1820,
+    "money_after_recycling": 1255,
+    "move_speed_upgrade_cost": 300,
+    "move_speed_before": 5.5,
+    "move_speed_after": 6.4,
+    "night_money": 1025,
+    "settlement_bonus": 70,
+    "relic_codex_viewed": true,
+    "relic_restoration_completed": false,
+    "full_seven_day_clear": false,
+    "all_equipment_pets_facilities_tested": false
+  },
+  "legacy_material": "Existing QA workbook, dates, tests, source/release links, and old evidence are retained as separate historical records. This capture does not certify all game features or the existing downloadable release.",
+  "screenshots": [
+    {
+      "file": "01-title.webp",
+      "capture": "01-title.png",
+      "width": 1920,
+      "height": 1080,
+      "sha256": "c82296da35fb23335c89a3005f4b773a7619f2e606112f5081d8752145c8e011"
+    },
+    {
+      "file": "02-goal.webp",
+      "capture": "03-day-goal.png",
+      "width": 1920,
+      "height": 1080,
+      "sha256": "522d520b32d47571a8bf3a458c2e0271655bc9f1e594e0d5f955021081ec3784"
+    },
+    {
+      "file": "03-entrance.webp",
+      "capture": "04-entrance.png",
+      "width": 1920,
+      "height": 1080,
+      "sha256": "041ee47d687942534d3d0b7c52e51d5de3cebbb8a23fbb7f072a62839e0029a2"
+    },
+    {
+      "file": "04-underground-mine.webp",
+      "capture": "05-digging.png",
+      "width": 1920,
+      "height": 1080,
+      "sha256": "b09f395ffba6fe7ede697323274efe1abfe638e6965622ebd670fcc7e553aac3"
+    },
+    {
+      "file": "05-inventory.webp",
+      "capture": "12-inventory-detail.png",
+      "width": 1920,
+      "height": 1080,
+      "sha256": "3ce30c52bdde160af36192d10b38af8f673eec132a3a9c1fbde89d021cb35575"
+    },
+    {
+      "file": "06-deposit.webp",
+      "capture": "07-deposit.png",
+      "width": 1920,
+      "height": 1080,
+      "sha256": "12db4ee31c97412ff6cac3177a30997a228fe4ecae683f78561543154810a402"
+    },
+    {
+      "file": "07-sorting.webp",
+      "capture": "08-recycling.png",
+      "width": 1920,
+      "height": 1080,
+      "sha256": "d0fa5aeec24274678b76f0335e29c93e785250fd7047cbfa2c5c99ceba941b27"
+    },
+    {
+      "file": "08-correct-reward.webp",
+      "capture": "09-correct-reward.png",
+      "width": 1920,
+      "height": 1080,
+      "sha256": "9ad4b552fcd13f319e4c8b1e54aa73ff90cb81b1b0d1a1ebb3827d91a5659abd"
+    },
+    {
+      "file": "09-village-growth.webp",
+      "capture": "16-quota-growth-hud.png",
+      "width": 1920,
+      "height": 1080,
+      "sha256": "ec29279686fdf31ff838b3153086bc3607b3e0a9b9c8b86ca381279d935f6cb9"
+    },
+    {
+      "file": "10-upgrade.webp",
+      "capture": "18-upgrade-applied.png",
+      "width": 1920,
+      "height": 1080,
+      "sha256": "457eea2a58b3a01b58514a87e5e4913b9bd16f7db89fe4327d9866ea42806bc6"
+    },
+    {
+      "file": "11-relic-codex.webp",
+      "capture": "13-relic-codex.png",
+      "width": 1920,
+      "height": 1080,
+      "sha256": "f9ce621855407c7301fb266f8bd28f82734c181cd75b412008f8ca1bf219ab7e"
+    },
+    {
+      "file": "12-night-settlement.webp",
+      "capture": "19-settlement.png",
+      "width": 1920,
+      "height": 1080,
+      "sha256": "253d0c22c5f9bd36d84edf427b9203bef6e85c81f86c0b3921fb4851afe3b0ae"
+    }
+  ]
+}
